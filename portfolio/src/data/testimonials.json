@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Ravi Patel",
+    "role": "Home Buyer",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+    "rating": 5,
+    "text": "Exceptional service! Madhav Group understood our requirements perfectly and found our dream home in just 2 weeks. Their negotiation skills saved us a significant amount."
+  },
+  {
+    "id": 2,
+    "name": "Sneha Desai",
+    "role": "Property Investor",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+    "rating": 5,
+    "text": "I've worked with many realtors, but Madhav Group stands out. Their market insights are spot on, and they always present properties with excellent ROI potential. Highly recommended!"
+  },
+  {
+    "id": 3,
+    "name": "Vikram Singh",
+    "role": "NRI Buyer",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+    "rating": 4,
+    "text": "Being an NRI, buying property in India seemed daunting. Madhav Group made the entire process seamless, handling all the paperwork and legalities with utmost professionalism."
+  },
+  {
+    "id": 4,
+    "name": "Priya Sharma",
+    "role": "First-time Buyer",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+    "rating": 5,
+    "text": "The team at Madhav Group was patient and answered all our questions. They guided us through the entire home-buying journey without any pressure. We couldn't be happier with our new apartment."
+  }
+]

@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1a3c5e;
+  --color-accent: #c9a84c;
+  --color-bg: #f9f7f4;
+  --color-surface: #ffffff;
+  --color-text: #1c1c1c;
+  --color-muted: #6b7280;
+  --color-success: #16a34a;
+  --color-error: #dc2626;
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}

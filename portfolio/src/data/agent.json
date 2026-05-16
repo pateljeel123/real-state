@@ -1,0 +1,30 @@
+{
+  "name": "Madhav Group",
+  "title": "Senior Real Estate Consultant",
+  "phone": "+91 98765 43210",
+  "whatsapp": "919876543210",
+  "email": "contact@madhavgroup.com",
+  "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+  "bio": "With over 8 years of experience in the luxury real estate market, I specialize in finding the perfect homes for discerning clients. My approach is built on transparency, dedication, and a deep understanding of the local market dynamics. Whether you're a first-time buyer or a seasoned investor, I provide end-to-end guidance to ensure a seamless transaction.",
+  "experience": [
+    {
+      "year": "2020 - Present",
+      "company": "Elite Realty Group",
+      "role": "Senior Consultant",
+      "description": "Leading the luxury residential sales division, managing a portfolio of over ₹500 Cr. Awarded 'Top Performer' for three consecutive years."
+    },
+    {
+      "year": "2017 - 2020",
+      "company": "Prime Properties",
+      "role": "Real Estate Agent",
+      "description": "Specialized in premium apartments and villas in the rapidly developing zones. Closed over 100 successful deals."
+    },
+    {
+      "year": "2015 - 2017",
+      "company": "Urban Spaces LLC",
+      "role": "Sales Associate",
+      "description": "Assisted senior brokers in property valuations, client meetings, and legal documentation. Developed a strong foundation in real estate fundamentals."
+    }
+  ],
+  "skills": ["Residential Sales", "Commercial Leasing", "Luxury Homes", "Investment Advisory", "NRI Clients", "Negotiation", "Market Analysis", "Property Valuation"]
+}
